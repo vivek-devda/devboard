@@ -1,6 +1,6 @@
 # 🗂️ DevBoard — Kanban for Developers
 
-> An open source Kanban board built specifically for developers — with code snippets inside tasks, GitHub issue sync, and a built-in Pomodoro timer.
+> Fork with merged contribution fixing task-order persistence in a MERN-based Kanban application.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](./CONTRIBUTING.md)
